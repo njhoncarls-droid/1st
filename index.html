@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Monthsary</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="container">
+
+  <p id="text">
+    Hi Daba, I made this for you because you're someone who deserves special effort.
+    It's been <span id="counter"></span> since you said yes.
+  </p>
+
+  <p class="hint">For better experience, press play music.</p>
+
+  <button onclick="playMusic()">Play Music</button>
+  <br>
+
+  <button id="nextBtn" style="display:none;" onclick="location.href='page2.html'">
+    See More Surprise
+  </button>
+
+  <audio id="music" src="song.mp3"></audio>
+
+  <div id="lyrics"></div>
+
+</div>
+
+<script src="script.js"></script>
+<script>
+function playMusic(){
+  document.getElementById("music").play();
+  document.getElementById("nextBtn").style.display = "inline-block";
+}
+</script>
+
+</body>
+</html>

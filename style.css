@@ -1,0 +1,124 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #3503da, #3b3b3b, #0e0d0e);
+  color: white;
+  text-align: center;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+}
+
+h1, p {
+  font-size: 1.3rem;
+}
+
+#text {
+  min-height: 160px;
+}
+
+button {
+  position: static;
+  margin-top: 20px;
+  padding: 15px 25px;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 30px;
+  background: pink;
+  color: black;
+  cursor: pointer;
+}
+
+button:hover {
+  background: hotpink;
+}
+
+
+
+
+
+img {
+  width: 90%;
+  margin: 10px 0;
+  border-radius: 15px;
+}
+
+
+
+
+.container {
+  padding-bottom: 120px;
+}
+
+.hearts {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.heart {
+  position: absolute;
+  color: pink;
+  font-size: 20px;
+  animation: floatUp 6s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(100vh) scale(1);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-10vh) scale(1.5);
+    opacity: 0;
+  }
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+#fireworks {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+p {
+  margin-bottom: 20px;
+  line-height: 1.6em;
+}
+
+
+.night {
+  z-index: 0;
+}
+
+.flowers {
+  z-index: 2;
+  position: relative;
+}
+
+#loveMessage {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 22px; /* MALAKI NA */
+  color: white;
+  font-weight: bold;
+  padding: 10px;
+}
